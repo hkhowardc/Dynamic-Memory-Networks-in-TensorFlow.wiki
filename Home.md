@@ -26,3 +26,5 @@ https://www.tensorflow.org/api_docs/python/tf/contrib/rnn/GRUCell
 
 https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/rnn/python/ops/core_rnn_cell_impl.py
 https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py
+
+26 May 2017: I found that the strong supervision code has bug so it does not work at all
