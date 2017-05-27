@@ -28,3 +28,4 @@ https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/rnn/python
 https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py
 
 26 May 2017: I found that the strong supervision code has bug so it does not work at all
+27 May 2017: I found a bug in loading shuffled data
