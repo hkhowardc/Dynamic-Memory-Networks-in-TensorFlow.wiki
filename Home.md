@@ -27,6 +27,9 @@ https://www.tensorflow.org/api_docs/python/tf/contrib/rnn/GRUCell
 https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/rnn/python/ops/core_rnn_cell_impl.py
 https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/legacy_seq2seq/python/ops/seq2seq.py
 
-26 May 2017: I found that the strong supervision code has bug so it does not work at all
-27 May 2017: I found a bug in loading shuffled data
-07 Jun 2017: answer not lower case
+* 26 May 2017: I found that the strong supervision code has bug so it does not work at all
+* 27 May 2017: I found a bug in loading shuffled data
+* 07 Jun 2017: answer not lower case
+* 21 Jun 2017: word2vec truncated due to not specifying dtype
+* 21 Jun 2017: dmn_test.py and dmn_train.py determine dimension differently
+* 21 Jun 2017: <eos> embedding is not initialised as zero
