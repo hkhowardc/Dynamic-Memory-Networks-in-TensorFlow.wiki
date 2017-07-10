@@ -33,3 +33,5 @@ https://github.com/tensorflow/tensorflow/blob/r1.1/tensorflow/contrib/legacy_seq
 * 21 Jun 2017: word2vec truncated due to not specifying dtype
 * 21 Jun 2017: dmn_test.py and dmn_train.py determine dimension differently
 * 21 Jun 2017: <eos> embedding is not initialised as zero
+
+TODO remove shuffle before train/valid split
